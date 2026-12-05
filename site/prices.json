@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:29:24Z",
+ "updated": "2026-12-05T20:37:11Z",
  "watches": [
   {
    "id": "marlin1965",
@@ -12,7 +12,7 @@
    "off_regular": 0.0,
    "status": "at_low",
    "buy_url": "https://timex.com/products/marlin-1965-reissue-hand-wound-34mm-leather-strap-watch-tw2r47900",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -480,6 +480,10 @@
     [
      "2026-12-05T02:29:24Z",
      259.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
+     259.0
     ]
    ]
   },
@@ -494,7 +498,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://timex.com/collections/mk1-watches",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -962,6 +966,10 @@
     [
      "2026-12-05T02:29:24Z",
      309.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
+     309.0
     ]
    ]
   },
@@ -976,7 +984,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://timex.com/collections/automatic-watches",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -1440,6 +1448,10 @@
     [
      "2026-12-05T02:29:24Z",
      309.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
+     309.0
     ]
    ]
   },
@@ -1454,7 +1466,7 @@
    "off_regular": 0.0,
    "status": "at_low",
    "buy_url": "https://timex.com/collections/timex-e-line",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -1918,6 +1930,10 @@
     [
      "2026-12-05T02:29:24Z",
      379.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
+     379.0
     ]
    ]
   },
@@ -2024,7 +2040,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://www.majestyjewelers.com/citizen-nj0151-53m",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -2476,6 +2492,10 @@
     [
      "2026-12-05T02:29:24Z",
      355.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
+     355.0
     ]
    ]
   },
@@ -2490,7 +2510,7 @@
    "off_regular": 35.2,
    "status": "at_low",
    "buy_url": "https://orientwatchusa.com/products/ra-ag0002s30b",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -2958,6 +2978,10 @@
     [
      "2026-12-05T02:29:24Z",
      295.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
+     295.0
     ]
    ]
   },
@@ -2972,7 +2996,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://seikousa.com/products/srpk89",
-   "checked": "2026-12-05T02:29:24Z",
+   "checked": "2026-12-05T20:37:11Z",
    "stale": false,
    "in_stock": false,
    "note": "",
@@ -3435,6 +3459,10 @@
     ],
     [
      "2026-12-05T02:29:24Z",
+     415.0
+    ],
+    [
+     "2026-12-05T20:37:11Z",
      415.0
     ]
    ]
