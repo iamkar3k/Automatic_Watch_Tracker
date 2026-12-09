@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:53:42Z",
+ "updated": "2026-12-09T14:58:54Z",
  "watches": [
   {
    "id": "marlin1965",
@@ -12,7 +12,7 @@
    "off_regular": 0.0,
    "status": "at_low",
    "buy_url": "https://timex.com/products/marlin-1965-reissue-hand-wound-34mm-leather-strap-watch-tw2r47900",
-   "checked": "2026-12-09T01:53:42Z",
+   "checked": "2026-12-09T14:58:54Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -508,6 +508,10 @@
     [
      "2026-12-09T01:53:42Z",
      259.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
+     259.0
     ]
    ]
   },
@@ -522,7 +526,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://timex.com/collections/mk1-watches",
-   "checked": "2026-12-09T01:53:42Z",
+   "checked": "2026-12-09T14:58:54Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -1018,6 +1022,10 @@
     [
      "2026-12-09T01:53:42Z",
      309.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
+     309.0
     ]
    ]
   },
@@ -1032,7 +1040,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://timex.com/collections/automatic-watches",
-   "checked": "2026-12-09T01:53:42Z",
+   "checked": "2026-12-09T14:58:54Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -1524,6 +1532,10 @@
     [
      "2026-12-09T01:53:42Z",
      309.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
+     309.0
     ]
    ]
   },
@@ -1538,7 +1550,7 @@
    "off_regular": 0.0,
    "status": "at_low",
    "buy_url": "https://timex.com/collections/timex-e-line",
-   "checked": "2026-12-09T01:53:42Z",
+   "checked": "2026-12-09T14:58:54Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -2030,6 +2042,10 @@
     [
      "2026-12-09T01:53:42Z",
      379.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
+     379.0
     ]
    ]
   },
@@ -2136,11 +2152,18 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://www.majestyjewelers.com/citizen-nj0151-53m",
-   "checked": "2026-12-08T15:35:44Z",
-   "stale": true,
+   "checked": "2026-12-09T14:58:54Z",
+   "stale": false,
    "in_stock": true,
-   "note": "no price at citizenwatch.com; majestyjewelers.com: The read operation timed out; no price at teddybaldassarre.com; macys.com: HTTP 403; belk.com: HTTP 403; jcpenney.com: Page.goto: net::ERR_HTTP2_PROT",
-   "offers": [],
+   "note": "",
+   "offers": [
+    {
+     "retailer": "Majesty Jewelers",
+     "price": 355.0,
+     "url": "https://www.majestyjewelers.com/citizen-nj0151-53m",
+     "in_stock": true
+    }
+   ],
    "history": [
     [
      "2026-10-17T01:00:00Z",
@@ -2605,6 +2628,10 @@
     [
      "2026-12-08T15:35:44Z",
      355.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
+     355.0
     ]
    ]
   },
@@ -2619,7 +2646,7 @@
    "off_regular": 35.2,
    "status": "at_low",
    "buy_url": "https://orientwatchusa.com/products/ra-ag0002s30b",
-   "checked": "2026-12-09T01:53:42Z",
+   "checked": "2026-12-09T14:58:54Z",
    "stale": false,
    "in_stock": true,
    "note": "",
@@ -3115,6 +3142,10 @@
     [
      "2026-12-09T01:53:42Z",
      295.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
+     295.0
     ]
    ]
   },
@@ -3129,7 +3160,7 @@
    "off_regular": 0.0,
    "status": "above",
    "buy_url": "https://seikousa.com/products/srpk89",
-   "checked": "2026-12-09T01:53:42Z",
+   "checked": "2026-12-09T14:58:54Z",
    "stale": false,
    "in_stock": false,
    "note": "",
@@ -3620,6 +3651,10 @@
     ],
     [
      "2026-12-09T01:53:42Z",
+     415.0
+    ],
+    [
+     "2026-12-09T14:58:54Z",
      415.0
     ]
    ]
