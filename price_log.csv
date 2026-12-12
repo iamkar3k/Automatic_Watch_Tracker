@@ -11,3 +11,14 @@ Date,Watch,Model/Ref,Retailer,Price USD,List/Regular USD,Source type,Notes,URL
 2026-10-17,Orient Bambino Open Heart,RA-AG0002S30B (white),Orient Watch USA,295,455,search snippet,Sale price; US availability unclear,https://orientwatchusa.com/products/ra-ag0002s30b
 2026-10-17,Orient Bambino Open Heart,RA-AG0005L30B (blue),Orient Watch USA,295,455,search snippet,Sale price; US availability unclear,https://orientwatchusa.com/products/ra-ag0005l30b
 2026-10-17,Seiko 5 Sports SNXS,SRPK89 etc,Sakura Watches,285,395,search snippet,Retailer; MSRP 395; no Seiko US live price found,https://www.sakurawatches.com/watches/seiko-watches/filter/19-collection,5-sports
+2026-12-12,Timex Marlin 1965 Reissue Hand-Wound,TW2R47900,Timex.com,259,259,live (GitHub bot 05:55 UTC),Timex holiday sale code JOLLY25 = 25% off select styles; if eligible 194.25 (check product page for 25% off message),https://timex.com/products/marlin-1965-reissue-hand-wound-34mm-leather-strap-watch-tw2r47900
+2026-12-12,Timex MK1 Automatic,TW2Y71800,Timex.com,309,309,live (GitHub bot 05:55 UTC),JOLLY25 if eligible -> 231.75,https://timex.com/collections/mk1-watches
+2026-12-12,Timex Marlin Draper Automatic,TW2Y65000 37mm,Timex.com,309,309,live (GitHub bot 05:55 UTC),JOLLY25 if eligible -> 231.75; eligibility of Draper not confirmed,https://timex.com/collections/automatic-watches
+2026-12-12,Timex Automatic E Line,TW6A00500,Timex.com,379,379,live (GitHub bot 05:55 UTC),JOLLY25 if eligible -> 284.25,https://timex.com/collections/timex-e-line
+2026-12-12,Casio FB100W-1B,F-B100W-1B,Casio.com US,64.95,64.95,carried forward,No US discount found (resale excluded),https://www.casio.com/us/watches/casio/product.F-B100W-1B/
+2026-12-12,Casio FB100W-1A,F-B100W-1A,Casio.com US,64.95,64.95,carried forward,NY Watch Store lists 52 - authorization unverified so not counted,https://www.casio.com/us/watches/casio/product.F-B100W-1A/
+2026-12-12,Casio Edifice EFK110D-1A,EFK-110D-1A,Casio.com US,300,300,search,All US listings at 300 RRP; King Jewelers sold out,https://www.casio.com/us/watches/edifice/product.EFK-110D-1A/
+2026-12-12,Casio Edifice EFK110D-2A,EFK-110D-2A,Casio.com US,300,300,search,All US listings at 300 RRP,https://www.casio.com/us/watches/edifice/product.EFK-110D-2A/
+2026-12-12,TSUYOSA NJ0151-53M sunray sky blue,NJ0151-53M,Majesty Jewelers,355,355,live (GitHub bot 05:55 UTC),Long Island Watch sale 347 in search (undated); Citizen US Black Friday 306 ended,https://www.majestyjewelers.com/citizen-nj0151-53m
+2026-12-12,Orient Bambino Open Heart,RA-AG0002S30B,Orient Watch USA,295,455,live (GitHub bot 05:55 UTC),Standing sale 295 (35% off),https://orientwatchusa.com/products/ra-ag0002s30b
+2026-12-12,Seiko 5 Sports SNXS,SRPK89,Topper Jewelers,330,415,search (undated listing),Seiko USA 415 out of stock; Time Square Clock Shop 332; Long Island Watch 332 out of stock; verify stock before buying,https://topperjewelers.com/products/seiko-5-srpk89
