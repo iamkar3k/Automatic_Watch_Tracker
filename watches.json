@@ -211,6 +211,11 @@
     "url": "https://www.casio.com/us/watches/edifice/product.EFK-110D-1A/"
    },
    {
+    "type": "shopify_product",
+    "url": "https://teddybaldassarre.com/products/edifice-automatic-38mm-black",
+    "retailer": "Teddy Baldassarre"
+   },
+   {
     "type": "shopify_search",
     "base": "https://teddybaldassarre.com",
     "query": "EFK-110D-1A",
@@ -256,6 +261,11 @@
    {
     "type": "page",
     "url": "https://www.casio.com/us/watches/edifice/product.EFK-110D-2A/"
+   },
+   {
+    "type": "shopify_product",
+    "url": "https://teddybaldassarre.com/products/edifice-automatic-38mm-blue",
+    "retailer": "Teddy Baldassarre"
    },
    {
     "type": "shopify_search",
